@@ -12,7 +12,7 @@ pygame.init()
 # CELL = taille mta3 case wahda bel pixel. COLS w ROWS = 3adad el colonnes w el lignes mta3 el grille
 CELL = 20
 COLS, ROWS = 25, 20
-# Nsna3ou el fenetre (largeur = colonnes x taille case, hauteur = lignes x taille case), w nحott titre
+# Nsna3ou el fenetre (largeur = colonnes x taille case, hauteur = lignes x taille case), w n7ott titre
 screen = pygame.display.set_mode((COLS * CELL, ROWS * CELL))
 pygame.display.set_caption("Snake")
 # clock bech nتحكmou fi sor3at el jeu, w font lel ktiba (el score)
@@ -32,14 +32,14 @@ while True:
 
     # Njibou kol el evenements (touches, 9fal el fenetre...) elli sarou men el tour elli fet
     for event in pygame.event.get():
-        # Ken el user dhghat 3al croix, nسكrou pygame w el programme
+        # Ken el user dhghat 3al croix, nsakrou pygame w el programme
         if event.type == pygame.QUIT:
             pygame.quit()
             sys.exit()
         # Ken dhghat touche, nشoufou anehi wahda
         if event.type == pygame.KEYDOWN:
             # Kol fleche tbaddel el ittijeh. Chart "direction != ..." ymna3 el demi-tour
-            # (mathalan ken el serpent yemchi lel louta, maynjemch yرja3 lel fou9 direct)
+            # (mathalan ken el serpent yemchi lel louta, maynjemch yrja3 lel fou9 direct)
             if event.key == pygame.K_UP and direction != (0, 1):
                 direction = (0, -1)
             if event.key == pygame.K_DOWN and direction != (0, -1):
@@ -67,7 +67,7 @@ while True:
             game_over = True
         # Sinon, el serpent yetqaddem
         else:
-            # Nزidou el rass jdida fel awel mta3 el liste
+            # Nzidou el rass jdida fel awel mta3 el liste
             snake.insert(0, head)
             # Ken el rass wsolet lel makla: score +1, w makla jdida fi blasa okhra.
             # Ma n3mlouch pop(), donc el queue tb9a w el serpent yekber b case
@@ -78,7 +78,6 @@ while True:
             else:
                 snake.pop()
 
-    # ===== 3. Narsmou =====
     # N3abbiw el ecran kol b lawn el fond, w narsmou el makla (mostatil ahmar) fi blasatha
     # (x pixel = colonne * CELL, y pixel = ligne * CELL)
     screen.fill((20, 20, 40))
